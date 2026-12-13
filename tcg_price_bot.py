@@ -23,7 +23,7 @@ HISTORY_FILE = "prices_history.json"
 
 # Produkty do monitorowania — 30th Celebration
 PRODUCTS = [
-    # ETB
+    # ==================== ETB ====================
     {
         "name": "30th Celebration Elite Trainer Box (ETB)",
         "url": "https://www.pokekarty.pl/product/pokemon-tcg-30th-celebration-elite-trainer-box",
@@ -54,8 +54,14 @@ PRODUCTS = [
         "price_selector": ".price, .product-price",
         "shop": "gnom-sklep.pl"
     },
+    {
+        "name": "30th Celebration ETB - Xjoy",
+        "url": "https://www.xjoy.pl/pokemon-30th-celebration/26465-pokemon-tcg-30th-celebration-elite-trainer-box.html",
+        "price_selector": ".price, .current-price",
+        "shop": "xjoy.pl"
+    },
 
-    # Booster Bundle
+    # ==================== Booster Bundle ====================
     {
         "name": "30th Celebration Booster Bundle",
         "url": "https://www.pokekarty.pl/product/pokemon-tcg-30th-celebration-booster-bundle-2",
@@ -80,13 +86,31 @@ PRODUCTS = [
         "price_selector": ".price, .product-price",
         "shop": "flamberg.com.pl"
     },
-
-    # UPC
     {
-        "name": "30th Celebration UPC Day (Espeon ex)",
+        "name": "30th Celebration Booster Bundle - Xjoy",
+        "url": "https://www.xjoy.pl/pokemon-30th-celebration/26466-pokemon-tcg-30th-celebration-booster-bundle.html",
+        "price_selector": ".price, .current-price",
+        "shop": "xjoy.pl"
+    },
+    {
+        "name": "30th Celebration Booster Bundle - PokeTrader",
+        "url": "https://poketrader.eu/pokemon-tcg-30th-celebration-booster-bundle-p-761.html",
+        "price_selector": ".price, .product-price",
+        "shop": "poketrader.eu"
+    },
+
+    # ==================== UPC ====================
+    {
+        "name": "30th Celebration UPC Day (Espeon ex) - TCGLove",
         "url": "https://www.tcglove.pl/pokemon-30th-celebration-ultra-premium-collection-day-espeon-ex",
         "price_selector": ".price, span.price, .product-price",
         "shop": "tcglove.pl"
+    },
+    {
+        "name": "30th Celebration UPC Day (Espeon ex) - Zagrajnik",
+        "url": "https://zagrajnik.shop/pl/p/Pokemon-TCG-30th-Celebration-Ultra-Premium-Collection-Day-Espeon-ex/8824",
+        "price_selector": ".price, .product-price",
+        "shop": "zagrajnik.shop"
     },
     {
         "name": "30th Celebration UPC Night (Umbreon ex) - Zagrajnik",
@@ -100,8 +124,26 @@ PRODUCTS = [
         "price_selector": ".price, .product-price, span.price",
         "shop": "tcghobby.pl"
     },
+    {
+        "name": "30th Celebration UPC Day - Stajnia Gier",
+        "url": "https://stajnia-gier.pl/produkt/pokemon-tcg-30th-celebration-espeon-ex-ultra-premium-collection",
+        "price_selector": ".price, .product-price",
+        "shop": "stajnia-gier.pl"
+    },
+    {
+        "name": "30th Celebration UPC Day - PokeTrader",
+        "url": "https://poketrader.eu/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-p-738.html",
+        "price_selector": ".price, .product-price",
+        "shop": "poketrader.eu"
+    },
+    {
+        "name": "30th Celebration UPC Night - LetsGoTry",
+        "url": "https://letsgotry.pl/en/przedsprzedaz/17491--preorder-pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex.html",
+        "price_selector": ".price, .product-price",
+        "shop": "letsgotry.pl"
+    },
 
-    # Ditto Premium Collection
+    # ==================== Ditto Premium Collection ====================
     {
         "name": "30th Celebration Ditto Premium Collection - Pokekarty",
         "url": "https://www.pokekarty.pl/product/pokemon-tcg-30th-celebration-ditto-premium-collection",
@@ -114,8 +156,26 @@ PRODUCTS = [
         "price_selector": ".price, .product-price",
         "shop": "zagrajnik.shop"
     },
+    {
+        "name": "30th Celebration Ditto Premium Collection - Xjoy",
+        "url": "https://www.xjoy.pl/pokemon-30th-celebration/26555-pokemon-tcg-30th-celebration-ditto-premium-collection.html",
+        "price_selector": ".price, .current-price",
+        "shop": "xjoy.pl"
+    },
+    {
+        "name": "30th Celebration Ditto Premium Collection - Stajnia Gier",
+        "url": "https://stajnia-gier.pl/produkt/pokemon-tcg-30th-celebration-ditto-premium-collection",
+        "price_selector": ".price, .product-price",
+        "shop": "stajnia-gier.pl"
+    },
+    {
+        "name": "30th Celebration Ditto Premium Collection - PikaShop",
+        "url": "https://pikashop.pl/produkt/pokemon-30th-celebration-ditto-premium-collection/",
+        "price_selector": ".price, .product-price",
+        "shop": "pikashop.pl"
+    },
 
-    # Binder Collection
+    # ==================== Binder Collection ====================
     {
         "name": "30th Celebration Binder Collection - Pokekarty",
         "url": "https://www.pokekarty.pl/product/pokemon-tcg-30th-celebration-binder-collection",
@@ -128,13 +188,65 @@ PRODUCTS = [
         "price_selector": ".price, span.price",
         "shop": "tcglove.pl"
     },
+    {
+        "name": "30th Celebration Binder Collection - Xjoy",
+        "url": "https://www.xjoy.pl/pokemon-30th-celebration/26470-pokemon-tcg-30th-celebration-binder-collection.html",
+        "price_selector": ".price, .current-price",
+        "shop": "xjoy.pl"
+    },
 
-    # Figure Collection
+    # ==================== Figure Collection ====================
     {
         "name": "30th Celebration Figure Collection Mewtwo - TCGLove",
         "url": "https://www.tcglove.pl/pokemon-30th-celebration-figure-collection-mewtwo",
         "price_selector": ".price, span.price",
         "shop": "tcglove.pl"
+    },
+    {
+        "name": "30th Celebration Figure Collection Mew - Xjoy",
+        "url": "https://www.xjoy.pl/pokemon-30th-celebration/26556-pokemon-tcg-30th-celebration-figure-collection-mew.html",
+        "price_selector": ".price, .current-price",
+        "shop": "xjoy.pl"
+    },
+
+    # ==================== Poster Collection ====================
+    {
+        "name": "30th Celebration Poster Collection - PikaShop",
+        "url": "https://pikashop.pl/produkt/pokemon-30th-celebration-poster-collection/",
+        "price_selector": ".price, .product-price",
+        "shop": "pikashop.pl"
+    },
+    {
+        "name": "30th Celebration Poster Collection - Xjoy",
+        "url": "https://www.xjoy.pl/pokemon-30th-celebration/26467-pokemon-tcg-30th-celebration-poster-collection.html",
+        "price_selector": ".price, .current-price",
+        "shop": "xjoy.pl"
+    },
+
+    # ==================== Allegro (wyszukiwania) ====================
+    {
+        "name": "30th Celebration ETB - Allegro",
+        "url": "https://allegro.pl/listing?string=pokemon%2030th%20celebration%20elite%20trainer%20box&order=p",
+        "price_selector": "span[aria-label*='zł'], .price, [class*='price']",
+        "shop": "allegro.pl"
+    },
+    {
+        "name": "30th Celebration Booster Bundle - Allegro",
+        "url": "https://allegro.pl/listing?string=pokemon%2030th%20celebration%20booster%20bundle&order=p",
+        "price_selector": "span[aria-label*='zł'], .price, [class*='price']",
+        "shop": "allegro.pl"
+    },
+    {
+        "name": "30th Celebration UPC - Allegro",
+        "url": "https://allegro.pl/listing?string=pokemon%2030th%20celebration%20ultra-premium%20collection&order=p",
+        "price_selector": "span[aria-label*='zł'], .price, [class*='price']",
+        "shop": "allegro.pl"
+    },
+    {
+        "name": "30th Celebration Ditto - Allegro",
+        "url": "https://allegro.pl/listing?string=pokemon%2030th%20celebration%20ditto%20premium&order=p",
+        "price_selector": "span[aria-label*='zł'], .price, [class*='price']",
+        "shop": "allegro.pl"
     },
 ]
 
